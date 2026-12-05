@@ -1,0 +1,107 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/simulation/modelsim
+vfrequency_scaling
+Z1 !s110 1789825861
+!i10b 1
+!s100 AXm17eg5m]YS^3<L[Hz750
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I5m?Henk_6DB>;n@Vom[bk1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1789825330
+8D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/frequency_scaling.v
+FD:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/frequency_scaling.v
+!i122 2
+L0 20 38
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1789825861.000000
+!s107 D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/frequency_scaling.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code|D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/frequency_scaling.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 !s92 -vlog01compat -work work +incdir+D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code
+Z8 tCvgOpt 0
+vpwm_generator
+R1
+!i10b 1
+!s100 EAdLhk:YYV9nlQ_n]G>2L3
+R2
+IONzQKooP[J8Be>FolB1k;0
+R3
+R0
+w1789825490
+8D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/pwm_generator.v
+FD:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/pwm_generator.v
+!i122 1
+L0 19 56
+R4
+r1
+!s85 0
+31
+Z9 !s108 1789825860.000000
+!s107 D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/pwm_generator.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code|D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/pwm_generator.v|
+!i113 1
+R6
+R7
+R8
+vt1a_fs_pwm_bdf
+!s110 1789825860
+!i10b 1
+!s100 Q>aT2]dA?OIM00?g?S1Mb2
+R2
+I3M5OYOTj2:hEDW<MT57lX1
+R3
+R0
+w1789751029
+8D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v
+FD:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v
+!i122 0
+L0 20 39
+R4
+r1
+!s85 0
+31
+R9
+!s107 D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code|D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v|
+!i113 1
+R6
+R7
+R8
+vtb
+R1
+!i10b 1
+!s100 4Gmhm@^L9Ahl7`DSC2:Nk2
+R2
+IEm3DW]CR8[`kTAYnN7EOC2
+R3
+R0
+w1789744417
+8D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/.test/tb.v
+FD:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/.test/tb.v
+!i122 3
+L0 4 121
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/.test|D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/.test/tb.v|
+!i113 1
+R6
+!s92 -vlog01compat -work work +incdir+D:/Eyantra/eYRC_26-27_Logic-Quest/Task_1/Task_1A/t1a_fs_pwm/.test
+R8
